@@ -1,15 +1,18 @@
+import Link from 'next/link';
 import styles from './Resume.module.css';
-const skillGroups = [
-  { title: 'Core stack', skills: ['C# / .NET', 'SQL / T-SQL', 'Azure', 'ASP.NET Core', 'Blazor', 'EF Core'] },
-  { title: 'Development & cloud tools', skills: ['AWS Lambda / S3', 'Python', 'JavaScript / TypeScript', 'React', 'Git / GitHub Actions'] },
-  { title: 'Integrations & automation', skills: ['REST APIs', 'GraphQL', 'AI integrations', 'Document processing'] },
-  { title: 'Quality & delivery', skills: ['Automated testing', 'Playwright', 'Data validation', 'CI/CD', 'Release coordination', 'Technical documentation'] },
-];
-const experience = [
-  ['ImagineSoftware', 'AI Specialist', 'Mar 2025 – May 2026', 'Developed a C#/.NET WinUI reporting application integrating OpenAI APIs and SQL Server; validated generated queries against 79 business questions across four formal testing rounds. Built AWS document processing and API integrations, developed multimodal extraction workflows, and collaborated with business and engineering teams on requirements, testing, and troubleshooting.'],
-  ['Brooksource at Ally Financial', 'Technical Release Coordinator', 'Feb 2024 – Sep 2024', 'Coordinated software release readiness across 15+ engineering teams, tracking implementation dependencies, change approvals, technical blockers, and production handoffs.'],
-  ['Domtar', 'Test Automation Engineer Intern', 'May 2023 – Aug 2023', 'Supported SAP ERP testing through workflow analysis, test automation, defect documentation, and communication with enterprise teams.'],
-];
+import { summary, skills, experience, operations, projects, credentials } from '../data/experience';
+const resumePath = '/documents/jake-magri-resume.pdf';
+function ExperienceGroup({ title, entries, id }) {
+  return <section id={id} className={styles.experience}><h2>{title}</h2>{entries.map(([company,role,dates,bullets]) => <article key={company}><p className={styles.eyebrow}>{dates} · Charlotte, NC</p><h3>{role} · {company}</h3><ul>{bullets.map(bullet => <li key={bullet}>{bullet}</li>)}</ul></article>)}</section>;
+}
 export default function Resume() {
-  return <main className={styles.pageShell}><section className={styles.heroBlock}><p className={styles.eyebrow}>Experience & technical foundation</p><h1 className={styles.resumeHeader}>Software, systems, and delivery.</h1><p className={styles.resumeHeaderText}>Professional experience in C#/.NET applications, SQL reporting, AWS data workflows, API integrations, testing, and enterprise release coordination. Azure Fundamentals certified, with a focus on reliable business applications and cloud systems.</p><div className={styles.ctaRow}><a className={styles.primaryCta} href="/documents/jake-magri-resume.pdf" download="Jake-Magri-Software-Resume.pdf">Download résumé</a><a className={styles.secondaryCta} href="#experience">Read experience</a></div></section><section className={styles.skillGrid} aria-label="Technical skills">{skillGroups.map(g => <article key={g.title} className={styles.stackCategory}><h2>{g.title}</h2><div className={styles.skillPillContainer}>{g.skills.map(s => <span key={s} className={styles.skillPill}>{s}</span>)}</div></article>)}</section><section id="experience" className={styles.experience}><h2>Professional experience</h2>{experience.map(([company,role,dates,summary]) => <article key={company}><p className={styles.eyebrow}>{dates}</p><h3>{role} · {company}</h3><p>{summary}</p></article>)}<h2>Education & credentials</h2><p><strong>University of North Carolina at Charlotte</strong><br />BSBA, Management Information Systems · December 2023 · GPA: 3.92</p><p>Full-Stack Development Certificate · December 2024<br />Microsoft Certified: Azure Fundamentals (AZ-900) · 2026<br />Certified Scrum Product Owner (CSPO) · August 2026</p><p><strong>Military service</strong><br />Army National Guard · 2019–2021</p></section><details className={styles.experience}><summary>Preview résumé PDF</summary><iframe src="/documents/jake-magri-resume.pdf" title="Jake Magri software development résumé" width="100%" height="850" loading="lazy" /><p><a href="/documents/jake-magri-resume.pdf">Open the résumé directly</a> if your browser cannot display the preview.</p></details></main>;
+  return <main className={styles.pageShell}>
+    <section className={styles.heroBlock}><p className={styles.eyebrow}>Business &amp; technology consulting · Implementation &amp; delivery</p><h1 className={styles.resumeHeader}>Experience &amp; credentials.</h1><p className={styles.resumeHeaderText}>{summary}</p><div className={styles.ctaRow}><a className={styles.primaryCta} href={resumePath} download="Jake-Magri-Business-Technology-Consulting.pdf">Download résumé</a><a className={styles.secondaryCta} href="#experience">Read experience</a></div></section>
+    <section className={styles.skillGrid} aria-label="Core competencies">{skills.map(([title,items]) => <article key={title} className={styles.stackCategory}><h2>{title}</h2><div className={styles.skillPillContainer}>{items.map(skill => <span key={skill} className={styles.skillPill}>{skill}</span>)}</div></article>)}</section>
+    <ExperienceGroup title="Professional experience" entries={experience} id="experience" />
+    <ExperienceGroup title="Business ownership & operations experience" entries={operations} id="operations" />
+    <section className={styles.experience}><h2>Selected projects</h2>{projects.map(([slug,title,description]) => <article key={slug}><h3>{slug === 'outreachflow' ? <Link href={'/projects/' + slug}>{title}</Link> : title}</h3><p>{description}</p></article>)}</section>
+    <section className={styles.experience}><h2>Education &amp; certifications</h2>{credentials.map(([institution,credential]) => <p key={credential}><strong>{institution}</strong><br />{credential}</p>)}</section>
+    <details className={styles.experience}><summary>Preview résumé PDF</summary><iframe src={resumePath} title="Jake Magri business and technology consulting résumé" width="100%" height="850" loading="lazy" /><p><a href={resumePath}>Open the résumé directly</a> if your browser cannot display the preview.</p></details>
+  </main>;
 }
