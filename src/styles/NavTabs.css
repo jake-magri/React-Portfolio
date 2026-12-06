@@ -7,4 +7,4 @@
 .site-menu a { display: block; padding: .65rem .9rem; border-radius: 8px; color: white; }
 .site-menu a:hover, .site-menu a[aria-current=page] { background: #254b37; color: white; }
 .site-menu-button { display: none; background: transparent; color: white; border: 1px solid #8fcb9b; border-radius: 8px; padding: .6rem .9rem; }
-@media(max-width: 640px) { .site-nav-inner { flex-wrap: wrap; } .site-menu-button { display: block; } .site-menu { display: none; width: 100%; flex-direction: column; } .site-menu.is-open { display: flex; } }
+@media(max-width: 800px) { .site-nav-inner { flex-wrap: wrap; } .site-menu-button { display: block; } .site-menu { display: none; width: 100%; flex-direction: column; } .site-menu.is-open { display: flex; } }

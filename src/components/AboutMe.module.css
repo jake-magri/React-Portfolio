@@ -206,7 +206,7 @@
 
 .focusGrid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
 }
 
@@ -284,3 +284,9 @@
     width: 100%;
   }
 }
+
+.metricsGrid { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+.metricsGrid div { display: flex; flex-direction: column; gap: .35rem; border-radius: 1rem; background: rgba(255,255,255,.92); color: #173329; padding: .95rem; }
+.metricsGrid strong { font-size: clamp(1.65rem, 4vw, 2.3rem); line-height: 1.1; }
+.metricsGrid span { font-size: .88rem; line-height: 1.35; }
+@media (max-width: 360px) { .metricsGrid { grid-template-columns: 1fr; } }
