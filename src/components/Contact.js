@@ -3,7 +3,7 @@ import useEmailFallback from '../hooks/useEmailFallback';
 import styles from './Contact.module.css';
 import SlidingText from './SlidingText';
 
-const contactReasons = ['Software development', 'Technical analyst', 'Application implementation', 'Business applications & integrations', 'Charlotte · Hybrid · Remote'];
+const contactReasons = ['Business & technology consulting', 'Business systems analysis', 'Implementation', 'Technology delivery', 'Charlotte · Hybrid · Remote'];
 
 export default function Contact() {
   const [name, setName] = useState('');
@@ -19,7 +19,7 @@ export default function Contact() {
       return;
     }
 
-    const subject = encodeURIComponent('Career inquiry - jakemagri.dev');
+    const subject = encodeURIComponent('Professional inquiry - jakemagri.dev');
     const body = encodeURIComponent(`Hi Jake,\n\nName: ${name}\nEmail: ${email}\n\nOpportunity:\n${message}`);
     scheduleHint(`https://mail.google.com/mail/?view=cm&fs=1&to=jake.magri2%40gmail.com&su=${subject}&body=${body}`);
     window.location.href = `mailto:jake.magri2@gmail.com?subject=${subject}&body=${body}`;
@@ -33,8 +33,8 @@ export default function Contact() {
             direction="left"
             text={
               <>
-                <p className={styles.eyebrow}>Let’s talk about your team</p>
-                <h1>Build useful software together.</h1>
+                <p className={styles.eyebrow}>Let’s connect</p>
+                <h1>Let’s solve useful business problems.</h1>
               </>
             }
           />
@@ -42,7 +42,7 @@ export default function Contact() {
             direction="fade"
             text={
               <p className={styles.heroText}>
-                I’m exploring software development, technical analyst, and application implementation opportunities. I’m especially interested in teams with shared context, thoughtful reviews, and clear ownership of work.
+                I’m exploring business and technology consulting, analyst, implementation and technical delivery opportunities. I enjoy working with stakeholders and technical teams to understand problems, evaluate solutions and deliver reliable outcomes.
               </p>
             }
           />
@@ -79,10 +79,10 @@ export default function Contact() {
               onChange={(e) => setEmail(e.target.value)}
             />
 
-            <label htmlFor="message">Opportunity or team details</label>
+            <label htmlFor="message">Opportunity or project details</label>
             <textarea
               className={styles.contactFormTextarea}
-              placeholder="Tell me about the role, team, location, and work you’re building."
+              placeholder="Tell me about your business problem, role, team or project."
               required
               id="message"
               name="Message"
