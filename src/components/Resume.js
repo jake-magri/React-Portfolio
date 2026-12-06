@@ -11,7 +11,7 @@ export default function Resume() {
     <section className={styles.skillGrid} aria-label="Core competencies">{skills.map(([title,items]) => <article key={title} className={styles.stackCategory}><h2>{title}</h2><div className={styles.skillPillContainer}>{items.map(skill => <span key={skill} className={styles.skillPill}>{skill}</span>)}</div></article>)}</section>
     <ExperienceGroup title="Professional experience" entries={experience} id="experience" />
     <ExperienceGroup title="Business ownership & operations experience" entries={operations} id="operations" />
-    <section className={styles.experience}><h2>Selected projects</h2>{projects.map(([slug,title,description]) => <article key={slug}><h3>{slug === 'outreachflow' ? <Link href={'/projects/' + slug}>{title}</Link> : title}</h3><p>{description}</p></article>)}</section>
+    <section className={styles.experience}><h2>Selected projects</h2>{projects.map(([slug,title,description]) => <article key={slug}><h3><Link href={'/projects/' + slug}>{title}</Link></h3><p>{description}</p></article>)}</section>
     <section className={styles.experience}><h2>Education &amp; certifications</h2>{credentials.map(([institution,credential]) => <p key={credential}><strong>{institution}</strong><br />{credential}</p>)}</section>
     <details className={styles.experience}><summary>Preview résumé PDF</summary><iframe src={resumePath} title="Jake Magri business and technology consulting résumé" width="100%" height="850" loading="lazy" /><p><a href={resumePath}>Open the résumé directly</a> if your browser cannot display the preview.</p></details>
   </main>;
