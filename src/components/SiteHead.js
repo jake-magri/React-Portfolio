@@ -1,6 +1,6 @@
 import Head from 'next/head';
 import { useRouter } from 'next/router';
-export default function SiteHead({ title = 'Jake Magri | Software Developer', description = 'Charlotte software developer working with C#/.NET, SQL, Azure, APIs, Python, and web technologies. Experience in implementation, testing, and enterprise delivery.' }) {
+export default function SiteHead({ title = 'Jake Magri | Business & Technology', description = 'Charlotte business and technology professional with experience in enterprise AI, business systems analysis, implementation, cloud and data solutions, and cross-functional delivery.' }) {
   const { asPath } = useRouter();
   const path = asPath.split(/[?#]/)[0];
   const canonical = `https://jakemagri.dev${path === '/' ? '/' : `${path.replace(/\/$/, '')}/`}`;

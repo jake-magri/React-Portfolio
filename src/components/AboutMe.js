@@ -1,30 +1,39 @@
- import Link from 'next/link';
+import Link from 'next/link';
 import styles from './AboutMe.module.css';
 const focusAreas = [
-  { title: 'Business applications', text: 'C#/.NET, SQL, and Azure for applications that help people complete real operational work.' },
-  { title: 'Integrations & automation', text: 'APIs, Python, and document-processing workflows that connect systems and reduce manual steps.' },
-  { title: 'Testing & delivery', text: 'Experience with test automation, release coordination, technical documentation, and cross-team communication.' },
+  { title: 'Business analysis', text: 'Requirements discovery, process analysis, stakeholder engagement and solution evaluation.' },
+  { title: 'Technology solutions', text: 'Enterprise applications, AI, cloud, data architecture and integrations, grounded in hands-on engineering experience.' },
+  { title: 'Implementation & delivery', text: 'Cross-functional coordination, functional validation, change management and operational readiness.' },
+  { title: 'Business operations', text: 'Financial analysis, entrepreneurship, customer engagement and team leadership.' },
+];
+const highlights = [
+  ['15+', 'Engineering teams coordinated'], ['98%', 'On-time release delivery supported'],
+  ['11', 'Business reporting domains'], ['$60K', 'Upfront enterprise sale supported'],
 ];
 export default function AboutMe() {
   return <main className={styles.pageShell}>
     <section className={styles.heroSection}>
       <div className={styles.heroCopy}>
-        <p className={styles.eyebrow}>Jake Magri · Software Developer · Charlotte, NC</p>
-        <h1>Useful software.<br />Clear business purpose.</h1>
-        <p className={styles.heroText}>I build and connect business applications with C#/.NET, SQL, Azure, and APIs. My background combines software implementation, AI-assisted workflows, testing, and enterprise release coordination.</p>
-        <div className={styles.ctaRow}><Link href="/portfolio" className={styles.primaryCta}>Explore my work</Link><Link href="/resume" className={styles.secondaryCta}>Experience & résumé</Link></div>
-        <div className={styles.trustLine}>{['C# / .NET', 'SQL', 'Azure', 'Python', 'JavaScript / TypeScript'].map(s => <span key={s}>{s}</span>)}</div>
+        <p className={styles.eyebrow}>Jake Magri · Business &amp; Technology · Charlotte, NC</p>
+        <h1>Business insight.<br />Technical execution.</h1>
+        <p className={styles.heroText}>I connect strategic goals with technical execution to build useful, reliable systems. My experience spans enterprise AI, business systems analysis, technology delivery, financial analysis and operational leadership.</p>
+        <div className={styles.ctaRow}><Link href="/portfolio" className={styles.primaryCta}>Explore my work</Link><Link href="/resume" className={styles.secondaryCta}>Experience &amp; résumé</Link></div>
+        <div className={styles.trustLine}>{['Business Systems', 'Solution Design', 'Technology Delivery', 'AI & Automation', 'Cloud & Data'].map(skill => <span key={skill}>{skill}</span>)}</div>
       </div>
-      <aside className={styles.heroCard} aria-label="What I bring to a team">
-        <div className={styles.cardHeader}><span className={styles.statusDot} aria-hidden="true" /><span>From requirement to working software</span></div>
-        <div className={styles.workflowPreview}><div>01. Clarify the user’s task</div><div>02. Implement a focused change</div><div>03. Test and document the behavior</div><div>04. Review, learn, and improve</div></div>
-        <p className={styles.cardNote}>I value clear requirements, thoughtful code review, and teammates who share context. I enjoy talking with users and making technical work understandable.</p>
+      <aside className={styles.heroCard} aria-label="Selected professional experience">
+        <div className={styles.cardHeader}><span className={styles.statusDot} aria-hidden="true" /><span>Selected enterprise experience</span></div>
+        <div className={styles.metricsGrid}>{highlights.map(([value,label]) => <div key={label}><strong>{value}</strong><span>{label}</span></div>)}</div>
+        <p className={styles.cardNote}>Healthcare AI initiatives at ImagineSoftware and enterprise release coordination at Ally Financial.</p>
       </aside>
     </section>
     <section className={styles.sectionBlock}>
-      <div className={styles.sectionIntro}><p className={styles.eyebrow}>My technical foundation</p><h2>Building with business context.</h2><p>A degree in Management Information Systems, a Full-Stack Web Development Certificate from UNC Charlotte, and experience in healthcare technology, financial services, and enterprise testing shape how I approach software.</p></div>
-      <div className={styles.focusGrid}>{focusAreas.map(a => <article key={a.title} className={styles.focusCard}><h3>{a.title}</h3><p>{a.text}</p></article>)}</div>
+      <div className={styles.sectionIntro}><p className={styles.eyebrow}>Professional foundation</p><h2>Business context meets technical depth.</h2><p>My Management Information Systems degree (3.92 GPA), full-stack development certificate, Azure Fundamentals and Certified Scrum Product Owner credentials complement experience in healthcare technology, financial services, enterprise testing and business operations.</p></div>
+      <div className={styles.focusGrid}>{focusAreas.map(area => <article key={area.title} className={styles.focusCard}><h3>{area.title}</h3><p>{area.text}</p></article>)}</div>
+      <div className={styles.trustLine}>{['C# / .NET', 'SQL / SSAS', 'AWS', 'Azure', 'REST APIs', 'ServiceNow', 'Jira'].map(skill => <span key={skill}>{skill}</span>)}</div>
     </section>
-    <section className={styles.splitSection}><div><p className={styles.eyebrow}>My next chapter</p><h2>Contributing and growing with a team.</h2></div><div className={styles.copyCard}><p>I’m exploring software development, technical analyst, and application implementation roles with collaborative engineering teams. My core stack is C#/.NET, SQL, and Azure, with Python for supporting automation and JavaScript/TypeScript for web applications.</p><p>Outside of software, I enjoy music, fitness, and working outdoors.</p><Link href="/contact" className={styles.secondaryCta}>Let’s talk about your team</Link></div></section>
+    <section className={styles.splitSection}>
+      <div><p className={styles.eyebrow}>My next chapter</p><h2>Understanding the problem. Delivering the solution.</h2></div>
+      <div className={styles.copyCard}><p>I’m exploring business and technology consulting, business systems analysis, implementation and technical delivery roles in Charlotte. I enjoy talking with users, evaluating practical solutions and working with people who bring complementary expertise.</p><p>I value clear scope, shared accountability and the opportunity to learn through real delivery. Outside of work, I enjoy music, fitness and working outdoors.</p><div className={styles.ctaRow}><Link href="/contact" className={styles.secondaryCta}>Let’s talk about your team</Link><Link href="/blogs" className={styles.secondaryCta}>Read my insights</Link></div></div>
+    </section>
   </main>;
 }

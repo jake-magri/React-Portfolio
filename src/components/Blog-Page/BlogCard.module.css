@@ -87,3 +87,5 @@
   background: #1b4d38;
   transform: translateY(-2px);
 }
+
+.category { color: #2e6a50; font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin-bottom: .8rem; }

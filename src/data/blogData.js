@@ -4,7 +4,7 @@ import radiologyImage from '../../public/images/radiology_ocr_workflow.png';
 import retrievalImage from '../../public/images/enterprise_knowledge_retrieval.png';
 import reportingImage from '../../public/images/natural_language_reporting.png';
 
-export const blogData = [
+const engineeringNotes = [
   {
     slug: 'document-intelligence-workflows',
     title: 'Designing Document Intelligence Workflows',
@@ -137,3 +137,41 @@ export const blogData = [
     `,
   },
 ];
+
+// Locally authored reflections; content is trusted static HTML.
+const reflections = [
+  {
+    "slug": "the-measure-of-progress",
+    "title": "The Measure of Progress",
+    "category": "Philosophy & technology",
+    "source": "Expanded from a LinkedIn reflection",
+    "excerpt": "Technological advancement, practical wisdom and human responsibility.",
+    "content": "<p>Working with AI has changed how I think about progress.</p>\n<p>The measure of progress is not merely the power humanity acquires, but the wisdom it cultivates to bear the responsibility of that power.</p>\n<p>Aristotle understood that practical wisdom develops through lived experience. In 1979, Hans Jonas examined how technological power expands human responsibility.</p>\n<p>AI brings these ideas into renewed relevance.</p>\n<h2>Capability and experience</h2>\n<p>Automation can accelerate execution without necessarily accelerating understanding.</p>\n<p>The distinction becomes important when we assume responsibility for outcomes that exceed our experience. Access to a capability does not inherently confer the judgment necessary to exercise it.</p>\n<p>Experience remains an essential component of professional development.</p>\n<h2>Responsibility and collaboration</h2>\n<p>Effective leadership does not require universal technical mastery.</p>\n<p>It requires an understanding of the problem, recognition of the limits of one's expertise, and the judgment to bring together the people capable of delivering a reliable solution.</p>\n<p>Responsibility can grow through collaboration rather than individual mastery alone.</p>\n<h2>The role of choice</h2>\n<p>Automation can facilitate human development or circumvent it.</p>\n<p>The distinction remains a matter of individual choice.</p>\n<p>The advancement of our tools is an invitation to advance ourselves.</p>\n<h2>Further reading</h2>\n<ul><li>Aristotle, <em>Nicomachean Ethics</em>, Book VI.</li><li>Hans Jonas, <em>The Imperative of Responsibility</em>, originally published in German in 1979.</li></ul>"
+  },
+  {
+    "slug": "where-software-projects-stall",
+    "title": "Where Software Projects Stall",
+    "category": "Project delivery",
+    "source": "Originally shared on LinkedIn",
+    "excerpt": "The relationship between technical architecture and organizational coordination.",
+    "content": "<p>Most software projects do not stall because the engineering is too hard. They stall in the handoffs between teams.</p>\n<p>Having worked across software development, test automation, and enterprise release coordination, the biggest force multiplier I have seen is simple: clear requirements upfront, visible dependencies across teams, and tight feedback loops before deployment.</p>\n<p>Good architecture solves technical complexity. Clear coordination solves organizational complexity. You need both to ship reliably.</p>"
+  },
+  {
+    "slug": "not-every-ai-problem-needs-a-better-model",
+    "title": "Not Every AI Problem Needs a Better Model",
+    "category": "Business systems",
+    "source": "Originally shared on LinkedIn",
+    "excerpt": "Reducing complexity through better data architecture and interfaces.",
+    "content": "<p>Not every AI problem needs a better model. Sometimes, it needs a better interface.</p>\n<p>One of my biggest takeaways from working with enterprise AI is how much complexity can be reduced through good data architecture.</p>\n<p>Instead of expecting AI to interpret messy, business-specific data, we can use data pipelines and semantic layers to expose consistent, reusable information.</p>\n<p>The result? More reliable AI, simpler integrations, and systems that are easier to maintain and scale.</p>\n<p>Good architecture reduces how much complexity each system needs to understand.</p>\n<p>A principle that extends well beyond LLMs to machine learning, analytics, and software engineering.</p>"
+  },
+  {
+    "slug": "preserving-the-craft-in-the-age-of-ai",
+    "title": "Preserving the Craft in the Age of AI",
+    "category": "Engineering & leadership",
+    "source": "Originally shared on LinkedIn",
+    "excerpt": "The distinction between amplifying engineering capabilities and replacing their development.",
+    "content": "<p>Engineering teams are seeing a rapid shift from using AI as a tool to relying on it as a primary builder and they're learning the consequences.</p>\n<p>When developers stay hands on with their code, they maintain the deep context needed to spot structural risks and build intuitive features. But when delegating complex implementation to AI agents, we risk losing the essential muscle memory and passion of the craft.</p>\n<p>Velocity is not a substitute for quality. True long term productivity comes from empowering engineers to remain the architects of their work, rather than just the editors of an algorithm's output.</p>\n<p>Leaders need to distinguish between where AI acts as a smart force multiplier for repeatable tasks, and where it acts as a cognitive crutch for custom, creative engineering. Balancing these is the new challenge for every tech leader.</p>"
+  }
+];
+
+export const blogData = [...reflections, ...engineeringNotes.map(note => ({ ...note, category: 'Engineering design note' }))];
