@@ -1,14 +1,161 @@
 // Public summaries only. No client code, patient data, or internal architecture is included.
 export const projects = [
-  { slug: 'outreachflow', title: 'OutreachFlow', category: 'Portfolio project · Business applications', summary: 'Business process automation for prospect research, lead management and reviewed outreach at Magri Exterior Services.', stack: 'C# / .NET 10, Blazor, ASP.NET Core Identity, EF Core, SQLite', problem: 'Running an exterior services business involves customer acquisition, prospect research, and organized follow-up. The application is designed to reduce repetitive work while preserving review before communication.', contribution: ['Implemented authenticated access, workspace data isolation, and prospect management workflows.', 'Integrated Tavily Search and Gmail APIs for research and reviewed outreach.', 'Implemented Playwright browser tests and GitHub Actions CI.'], validation: 'Browser tests and CI support regression checks; workspace isolation and approval workflows are important verification points.', boundary: 'Independent project developed for a business workflow; no external customer adoption, production impact metric or Azure deployment is claimed.' },
-  { slug: 'reporting-assistant', title: 'Natural-Language Reporting', category: 'Professional work · ImagineSoftware', summary: 'Developed a C#/.NET WinUI natural-language reporting application for healthcare revenue cycle management, mapping requirements across 11 domains and 300+ fields.', stack: 'C# / .NET, SQL Server, T-SQL, SSAS, WinUI, OpenAI APIs', problem: 'Business questions need to map to the right metrics, filters, and reporting context before a result can be useful.', contribution: ['Partnered with executive leadership, product, operations, engineering and business users to clarify revenue cycle reporting requirements; presented prototypes to the CEO and iterated on feedback.', 'Developed a C#/.NET WinUI application using OpenAI APIs and T-SQL; mapped requirements across 11 business domains and 300+ fields.', 'Helped evaluate an existing SQL Server Analysis Services (SSAS) cube and the potential need for a separate data lake.', 'Validated 79 representative business questions across four formal testing rounds against stored procedures and reference reports; investigated discrepancies in joins, filters, dates, aggregations and unsupported relationships.'], validation: 'The important checks are whether the interpreted question, selected data, and returned result agree. Ambiguous requests need clarification and test cases.', boundary: 'A public summary of professional work. Internal code and client data are not published; this is not a claim of universal query accuracy.' },
-  { slug: 'document-processing', title: 'Healthcare Document Processing', category: 'Professional work · ImagineSoftware', summary: 'Developed multimodal extraction for medical charge and demographic forms, supporting a radiology initiative associated with a $60K upfront enterprise sale and recurring processing revenue.', stack: 'Multimodal AI, document intelligence, structured data extraction, APIs', problem: 'Billing documents vary in structure and quality, making reliable extraction and review difficult.', contribution: ['Translated medical billing document needs into a multimodal extraction workflow for variable-layout charge and demographic forms.', 'Developed extraction capabilities for handwriting, checkboxes and structured fields; contributed to validation and communicated findings to technical and business stakeholders.', 'Supported a radiology initiative associated with a $60K upfront enterprise sale and recurring processing revenue.'], validation: 'Extracted values need comparison with source documents and review of missing or uncertain fields before downstream use.', boundary: 'No patient information or proprietary implementation is included. This summary does not assert compliance certification or unattended production reliability.' },
-  { slug: 'knowledge-retrieval', title: 'Enterprise Knowledge Retrieval', category: 'Professional work · ImagineSoftware', summary: 'Built an AWS document processing pipeline to prepare enterprise documentation for retrieval and synchronize an OpenAI vector store.', stack: 'AWS Lambda, S3, EventBridge, API Gateway, IAM coordination, OpenAI APIs', problem: 'Useful organizational knowledge is difficult to access when it is distributed across documentation and systems.', contribution: ['Built a scheduled AWS Lambda workflow to ingest enterprise documentation, prepare retrieval content and synchronize an OpenAI vector store.', 'Used S3 for state management and EventBridge for scheduling to support repeatable knowledge updates.', 'Implemented structured JSON workflows via API Gateway and coordinated IAM access with cloud administrators.', 'Connected knowledge-worker document uploads and stakeholder needs with implementation choices.'], validation: 'Answers should be checked against their source material. Retrieval quality, missing context, and uncertain answers remain important test cases.', boundary: 'Describes contributions to a team initiative; internal sources, code, and architecture are private.' },
-  { slug: 'release-coordination', title: 'Enterprise Release Coordination', category: 'Professional work · Brooksource at Ally Financial', summary: 'Coordinated weekly enterprise releases across 15+ engineering teams, supporting 98% on-time delivery.', stack: 'ServiceNow, Jira, Confluence, GitLab CI/CD, release readiness, SDLC', problem: 'A release depends on coordinated work across teams, with clear ownership and visibility into readiness.', contribution: ['Coordinated weekly Digital Sprint Releases across 15+ engineering teams, aligning scope, milestones, dependencies, approvals and production readiness.', 'Led release planning and deployment calls, communicated risks, clarified ownership, followed up on actions and escalated blockers.', 'Created, tracked and closed 300+ change requests using ServiceNow and Jira; built dashboards for approvals, owners and blockers, and maintained Confluence release procedures.', 'Supported 98% on-time delivery and process improvements that reduced release preparation time by 15% and deployment issues by 5%.'], validation: 'Readiness checks and documented handoffs made pending decisions and owners visible before release.', boundary: 'This was a technical release coordination role, rather than ownership of the teams’ application code.' },
-  { slug: 'volt-underground', title: 'Volt Underground', category: 'Portfolio project · Web development', image: '/images/volt-underground.png', summary: 'An e-commerce web application demonstrating a product catalog, shopping cart, and checkout workflow.', stack: 'React, TypeScript, MongoDB, Apollo GraphQL, Cypress', problem: 'An online store needs a coherent path from browsing products to reviewing a cart and checking out.', contribution: ['Built web application features using React and TypeScript.', 'Worked with a GraphQL API and MongoDB-backed application data.', 'Used Cypress to exercise application behavior.'], validation: 'Key behaviors include cart updates, navigation, and checkout interactions. A portfolio project is not evidence of a live commercial payment operation.', boundary: 'Portfolio work demonstrating web application skills. The image is a project screenshot; it is not a claim of commercial customer adoption.' },
-  { slug: 'hi-pub', title: 'HiPub', category: 'Portfolio project · Web development', image: '/images/hi-pub.png', summary: 'A web application exploring conversational recommendations and location-based discovery.', stack: 'JavaScript, LangChain.js, OpenAI API, Google Places, PostgreSQL, JWT', problem: 'A recommendation experience needs to connect conversational input with useful location data.', contribution: ['Integrated AI and location services in a web application.', 'Worked with PostgreSQL application data and JWT authentication.', 'Explored conversational interactions as a way to discover places.'], validation: 'Useful checks include API error handling, authentication behavior, and whether returned place information matches user intent.', boundary: 'Portfolio work. External API availability and generated recommendations require independent validation.' },
-  { slug: 'ai-receptionist', title: 'AI Receptionist Workflow', category: 'Concept · Workflow exploration', summary: 'A concept for capturing routine inquiries and routing follow-up to a person.', stack: 'Conversation design, API integration concepts', problem: 'Routine inquiries need consistent capture, clear ownership, and a reliable handoff.', contribution: ['Explored the steps from an incoming inquiry to a structured follow-up.', 'Outlined where human confirmation and escalation would be needed.'], validation: 'Before deployment, the concept would need tests for consent, incorrect details, failed integrations, and escalation.', boundary: 'A concept, not a deployed customer system. No production outcomes or customer adoption are claimed.' },
-  {"slug":"patient-billing-estimation","title":"Patient Billing Estimation","category":"Professional work · ImagineSoftware","summary":"Helped define a patient billing-estimation workflow combining insurance eligibility, payer fee schedules, procedure codes and business rules.","stack":"Healthcare revenue cycle management, requirements analysis, business rules, insurance eligibility","problem":"A patient estimate depends on the interaction of insurance eligibility, applicable fees, procedures and business rules.","contribution":["Helped define the workflow and the business information needed for explainable estimates.","Considered how eligibility data, fee schedules, procedure codes and business rules could be combined."],"validation":"Estimates would need verification against applicable coverage and pricing rules, with clear communication of uncertainty.","boundary":"Workflow definition contribution, not a claim of a deployed estimation system or guaranteed patient costs."},
-  {"slug":"sap-erp-test-automation","title":"SAP ERP Test Automation","category":"Professional work · Domtar","summary":"Automated SAP ERP validation, reducing testing cycle time by 30% and supporting 99% defect-free releases.","stack":"SAP ERP, C#, Tricentis Tosca, OpenText ALM","problem":"Enterprise changes require repeatable validation of workflows and communication of defects before release.","contribution":["Reviewed SAP ERP workflows and requirements and developed and executed automated tests.","Investigated failed tests, documented defects and collaborated with technical teams to validate fixes.","Contributed to a 30% reduction in testing cycle time and supported 99% defect-free releases."],"validation":"Test execution, failure investigation and defect documentation supported release quality.","boundary":"Internship contribution to enterprise testing; metrics describe the reported team outcomes, not independent ownership of releases."},
-  {"slug":"insurance-company-database","title":"Insurance Company Database","category":"Academic project · UNC Charlotte","summary":"Led a five-person team designing a relational insurance database covering 15 entities.","stack":"Microsoft Access, SQL, relational database design, reports and forms","problem":"An insurance business needs structured relationships between operational records and useful ways to query and report on them.","contribution":["Led a five-person academic team designing a Microsoft Access relational database covering 15 entities.","Developed five SQL queries, five reports and five forms."],"validation":"The schema, queries, reports and forms demonstrated relational modeling and business information access.","boundary":"Academic project; no production deployment or customer adoption is claimed."},
+  {
+    "slug": "reporting-assistant",
+    "title": "Natural-Language Reporting",
+    "category": "Professional work · ImagineSoftware",
+    "summary": "Mapped healthcare reporting requirements across 11 business domains and 300+ fields and developed a natural-language reporting MVP.",
+    "stack": "C# / .NET, SQL Server, T-SQL, SSAS, WinUI, OpenAI APIs",
+    "problem": "Business questions need to map to the right metrics, filters, and reporting context before a result can be useful.",
+    "contribution": [
+      "Worked with leadership, product, operations, engineering and business users to understand healthcare revenue cycle management (RCM) needs; presented reporting prototypes to the CEO and refined them based on feedback.",
+      "Mapped reporting requirements across 11 business domains and 300+ fields; helped evaluate an SSAS cube and a potential data lake. Developed and maintained a C#/.NET WinUI natural-language reporting MVP using OpenAI APIs and T-SQL.",
+      "Tested 79 RCM business questions across four formal rounds against stored procedures and reference reports; investigated joins, filters, dates, aggregations and unsupported relationships. Documented limitations and handoff details."
+    ],
+    "validation": "The important checks are whether the interpreted question, selected data, and returned result agree. Ambiguous requests need clarification and test cases.",
+    "boundary": "Reporting MVP pending further QA and stakeholder testing. Internal code and client data are not published; no production rollout or universal query accuracy is claimed."
+  },
+  {
+    "slug": "patient-billing-estimation",
+    "title": "Patient Billing Estimation",
+    "category": "Professional work · ImagineSoftware",
+    "summary": "Helped define a patient billing-estimation workflow combining insurance eligibility, payer fee schedules, procedure codes and business rules.",
+    "stack": "Healthcare revenue cycle management, requirements analysis, business rules, insurance eligibility",
+    "problem": "A patient estimate depends on the interaction of insurance eligibility, applicable fees, procedures and business rules.",
+    "contribution": [
+      "Helped define the workflow and the business information needed for explainable estimates.",
+      "Considered how eligibility data, fee schedules, procedure codes and business rules could be combined."
+    ],
+    "validation": "Estimates would need verification against applicable coverage and pricing rules, with clear communication of uncertainty.",
+    "boundary": "Workflow definition contribution, not a claim of a deployed estimation system or guaranteed patient costs."
+  },
+  {
+    "slug": "document-processing",
+    "title": "Healthcare Document Processing",
+    "category": "Professional work · ImagineSoftware",
+    "summary": "Developed OCR workflows using AWS Textract and OpenAI for medical charge and demographic forms.",
+    "stack": "AWS Textract, OpenAI APIs, OCR, structured data extraction",
+    "problem": "Billing documents vary in structure and quality, making reliable extraction and review difficult.",
+    "contribution": [
+      "Developed OCR workflows using AWS Textract and OpenAI to extract data from variable-layout medical charge and demographic forms, including handwriting and checkboxes, supporting a radiology initiative associated with a $60K upfront sale and recurring processing revenue."
+    ],
+    "validation": "Extracted values need comparison with source documents and review of missing or uncertain fields before downstream use.",
+    "boundary": "A public summary of my contribution. No patient data, proprietary implementation, compliance certification or unattended production reliability is claimed."
+  },
+  {
+    "slug": "knowledge-retrieval",
+    "title": "Enterprise Knowledge Retrieval",
+    "category": "Professional work · ImagineSoftware",
+    "summary": "Built an AWS document processing pipeline to prepare enterprise documentation for retrieval and synchronize an OpenAI vector store.",
+    "stack": "AWS Lambda, S3, EventBridge, API Gateway, IAM coordination, OpenAI APIs",
+    "problem": "Useful organizational knowledge is difficult to access when it is distributed across documentation and systems.",
+    "contribution": [
+      "Built a scheduled AWS Lambda, S3 and EventBridge pipeline to synchronize documentation with an OpenAI vector store; implemented JSON workflows through API Gateway and coordinated IAM access with cloud administrators."
+    ],
+    "validation": "Answers should be checked against their source material. Retrieval quality, missing context, and uncertain answers remain important test cases.",
+    "boundary": "Public summary of a technical contribution. Internal sources, code, and architecture are private."
+  },
+  {
+    "slug": "release-coordination",
+    "title": "Enterprise Release Coordination",
+    "category": "Professional work · Brooksource at Ally Financial",
+    "summary": "Reviewed weekly release tickets and linked change requests across three dashboards for a process involving 15+ engineering teams.",
+    "stack": "ServiceNow, Jira, Confluence, release coordination",
+    "problem": "Enterprise release processes need clear visibility into release tickets and linked change requests.",
+    "contribution": [
+      "Reviewed weekly Digital Sprint Release tickets and their linked change requests across three dashboards, supporting a release process involving 15+ engineering teams.",
+      "Facilitated release calls, followed up on action items and communicated issues to relevant stakeholders.",
+      "Tracked change request records in ServiceNow and Jira and maintained release procedures in Confluence."
+    ],
+    "validation": "Reviewed release records and linked changes, followed up on action items, and communicated issues to relevant stakeholders.",
+    "boundary": "Supported an established release process; did not own engineering teams, project scope, milestones, or overall delivery outcomes."
+  },
+  {
+    "slug": "sap-erp-test-automation",
+    "title": "SAP ERP Test Automation",
+    "category": "Professional work · Domtar",
+    "summary": "Supported automated SAP ERP testing using Tricentis Tosca.",
+    "stack": "SAP ERP, Tricentis Tosca",
+    "problem": "Enterprise changes require repeatable validation of workflows and communication of defects before release.",
+    "contribution": [
+      "Supported automated SAP ERP testing using Tricentis Tosca; reviewed test results, investigated failures and documented defects."
+    ],
+    "validation": "Reviewed test results, investigated failures and documented defects.",
+    "boundary": "Internship contribution to enterprise testing, not ownership of release quality or team performance metrics."
+  },
+  {
+    "slug": "insurance-company-database",
+    "title": "Insurance Company Database",
+    "category": "Academic project · UNC Charlotte",
+    "summary": "Led a five-person team designing a relational insurance database covering 15 entities.",
+    "stack": "Microsoft Access, SQL, relational database design, reports and forms",
+    "problem": "An insurance business needs structured relationships between operational records and useful ways to query and report on them.",
+    "contribution": [
+      "Led a five-person academic team designing a Microsoft Access relational database covering 15 entities.",
+      "Developed five SQL queries, five reports and five forms."
+    ],
+    "validation": "The schema, queries, reports and forms demonstrated relational modeling and business information access.",
+    "boundary": "Academic project; no production deployment or customer adoption is claimed."
+  },
+  {
+    "slug": "outreachflow",
+    "title": "OutreachFlow",
+    "category": "Portfolio project · Business applications",
+    "summary": "Independent application for prospect research, lead management and reviewed outreach.",
+    "stack": "C# / .NET 10, Blazor, ASP.NET Core Identity, EF Core, SQLite",
+    "problem": "Prospect research and follow-up can involve repetitive work. The application is designed to organize leads while preserving human review before outreach.",
+    "contribution": [
+      "Implemented authenticated access, workspace data isolation, and prospect management workflows.",
+      "Integrated Tavily Search and Gmail APIs for research and reviewed outreach.",
+      "Implemented Playwright browser tests and GitHub Actions CI."
+    ],
+    "validation": "Browser tests and CI support regression checks; workspace isolation and approval workflows are important verification points.",
+    "boundary": "Independent portfolio project; no external customer adoption, production impact metric or Azure deployment is claimed."
+  },
+  {
+    "slug": "volt-underground",
+    "title": "Volt Underground",
+    "category": "Portfolio project · Web development",
+    "image": "/images/volt-underground.png",
+    "summary": "An e-commerce web application demonstrating a product catalog, shopping cart, and checkout workflow.",
+    "stack": "React, TypeScript, MongoDB, Apollo GraphQL, Cypress",
+    "problem": "An online store needs a coherent path from browsing products to reviewing a cart and checking out.",
+    "contribution": [
+      "Built web application features using React and TypeScript.",
+      "Worked with a GraphQL API and MongoDB-backed application data.",
+      "Used Cypress to exercise application behavior."
+    ],
+    "validation": "Key behaviors include cart updates, navigation, and checkout interactions. A portfolio project is not evidence of a live commercial payment operation.",
+    "boundary": "Portfolio work demonstrating web application skills. The image is a project screenshot; it is not a claim of commercial customer adoption."
+  },
+  {
+    "slug": "hi-pub",
+    "title": "HiPub",
+    "category": "Portfolio project · Web development",
+    "image": "/images/hi-pub.png",
+    "summary": "A web application exploring conversational recommendations and location-based discovery.",
+    "stack": "JavaScript, LangChain.js, OpenAI API, Google Places, PostgreSQL, JWT",
+    "problem": "A recommendation experience needs to connect conversational input with useful location data.",
+    "contribution": [
+      "Integrated AI and location services in a web application.",
+      "Worked with PostgreSQL application data and JWT authentication.",
+      "Explored conversational interactions as a way to discover places."
+    ],
+    "validation": "Useful checks include API error handling, authentication behavior, and whether returned place information matches user intent.",
+    "boundary": "Portfolio work. External API availability and generated recommendations require independent validation."
+  },
+  {
+    "slug": "ai-receptionist",
+    "title": "AI Receptionist Workflow",
+    "category": "Concept · Workflow exploration",
+    "summary": "A concept for capturing routine inquiries and routing follow-up to a person.",
+    "stack": "Conversation design, API integration concepts",
+    "problem": "Routine inquiries need consistent capture, clear ownership, and a reliable handoff.",
+    "contribution": [
+      "Explored the steps from an incoming inquiry to a structured follow-up.",
+      "Outlined where human confirmation and escalation would be needed."
+    ],
+    "validation": "Before deployment, the concept would need tests for consent, incorrect details, failed integrations, and escalation.",
+    "boundary": "A concept, not a deployed customer system. No production outcomes or customer adoption are claimed."
+  }
 ];
