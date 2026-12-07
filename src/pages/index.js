@@ -1,4 +1,4 @@
 import AboutMe from '../components/AboutMe';
 import SiteHead from '../components/SiteHead';
 import Head from 'next/head';
-export default function Page() { return <><SiteHead title="Jake Magri | Business &amp; Technology" description="Charlotte business and technology professional with experience in enterprise AI, business systems analysis, implementation, cloud and data solutions, and cross-functional delivery." /><Head><meta name="google-site-verification" content="iLv9k0dPIQu_OGNySDAki1qfSN1UeKCKdAzWmzOTlcE" /></Head><AboutMe /></>; }
+export default function Page() { return <><SiteHead title="Jake Magri | Business Systems Analysis" description="Charlotte business and technology professional focused on business systems analysis, requirements, solution validation and technology delivery support, with hands-on AI and systems integration experience." /><Head><meta name="google-site-verification" content="iLv9k0dPIQu_OGNySDAki1qfSN1UeKCKdAzWmzOTlcE" /></Head><AboutMe /></>; }
