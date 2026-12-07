@@ -3,7 +3,7 @@ import useEmailFallback from '../hooks/useEmailFallback';
 import styles from './Contact.module.css';
 import SlidingText from './SlidingText';
 
-const contactReasons = ['Business & technology consulting', 'Business systems analysis', 'Implementation', 'Technology delivery', 'Charlotte · Hybrid · Remote'];
+const contactReasons = ['Business analysis', 'Business systems analysis', 'Functional consulting', 'Implementation', 'Charlotte · Hybrid · Remote'];
 
 export default function Contact() {
   const [name, setName] = useState('');
@@ -42,7 +42,7 @@ export default function Contact() {
             direction="fade"
             text={
               <p className={styles.heroText}>
-                I’m exploring business and technology consulting, analyst, implementation and technical delivery opportunities. I enjoy working with stakeholders and technical teams to understand problems, evaluate solutions and deliver reliable outcomes.
+                I’m pursuing business analyst, business systems analyst, technical business analyst and functional consultant roles. I enjoy working with stakeholders and technical teams to clarify requirements, evaluate solutions and support implementation.
               </p>
             }
           />
