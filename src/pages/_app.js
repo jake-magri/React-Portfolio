@@ -9,8 +9,8 @@ const App = ({ Component, pageProps }) => {
   return (
     <>
       <Head>
-        <title>Jake Magri | Business &amp; Technology</title>
-        <meta key="description" name="description" content="Charlotte business and technology professional with experience in enterprise AI, business systems analysis, implementation, cloud and data solutions, and cross-functional delivery." />
+        <title>Jake Magri | Business Systems Analysis</title>
+        <meta key="description" name="description" content="Charlotte business and technology professional focused on business systems analysis, requirements, solution validation and technology delivery support, with hands-on AI and systems integration experience." />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta charSet="utf-8" />
         <meta name="author" content="Jake Magri" />
