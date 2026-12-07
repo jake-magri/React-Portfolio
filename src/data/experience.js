@@ -1,82 +1,52 @@
-// Public resume content. Keep aligned with the approved downloadable resume.
-export const summary = "Business technology professional with experience translating operational needs into technical solutions, coordinating enterprise software delivery, and validating complex systems. Developed AI-enabled healthcare workflows, coordinated releases across 15+ engineering teams in financial services, and led customer-facing operations. BSBA in Management Information Systems; Azure Fundamentals (AZ-900) and Certified Scrum Product Owner (CSPO).";
+// Public résumé content, aligned with the Business Analyst résumé.
+export const summary = "MIS graduate with experience gathering business requirements, evaluating enterprise systems and developing and validating solutions. Background in healthcare technology, financial services and Agile delivery.";
 
 export const skills = [
   [
-    "Business analysis & solution delivery",
+    "Business analysis",
     [
       "Requirements gathering",
-      "Process mapping",
-      "User stories",
-      "Acceptance criteria",
-      "Prototype demonstrations",
-      "Functional validation",
-      "UAT",
-      "Process improvement"
+      "Stakeholder communication",
+      "Process analysis",
+      "Data mapping",
+      "Functional testing"
     ]
   ],
   [
-    "Project & client coordination",
+    "Technology delivery",
     [
-      "Stakeholder engagement",
       "Meeting facilitation",
-      "Scope and dependency tracking",
-      "Change management",
-      "Risk and issue escalation",
-      "Release readiness",
-      "Handoffs",
-      "Agile/Scrum"
+      "Agile/Scrum",
+      "Release coordination",
+      "Change tracking"
     ]
   ],
   [
-    "Technology & data",
+    "Enterprise systems & tools",
     [
-      "C#/.NET",
-      "SQL Server",
-      "T-SQL",
-      "SSAS",
-      "SAP ERP",
-      "REST/JSON APIs",
-      "OpenAI APIs",
-      "AWS Lambda",
-      "S3",
-      "API Gateway",
-      "EventBridge",
-      "IAM coordination",
-      "Azure fundamentals"
-    ]
-  ],
-  [
-    "Delivery & analysis tools",
-    [
+      "Excel",
+      "PowerPoint",
+      "SQL Server/T-SQL",
       "ServiceNow",
       "Jira",
       "Confluence",
       "Azure DevOps",
-      "Git/GitHub",
-      "GitLab CI/CD",
-      "Excel",
-      "PowerPoint",
-      "Tricentis Tosca",
-      "OpenText ALM"
+      "SAP ERP",
+      "SSAS",
+      "Tricentis Tosca"
     ]
   ],
   [
-    "Additional development tools",
+    "Development & integrations",
     [
-      "ASP.NET Core",
-      "Blazor",
-      "EF Core",
-      "Python (foundational)",
-      "JavaScript/TypeScript",
-      "React",
-      "GraphQL",
-      "Playwright",
-      "GitHub Actions",
-      "CI/CD",
-      "Data validation",
-      "Technical documentation",
-      "Document processing"
+      "C#/.NET",
+      "REST/JSON APIs",
+      "OpenAI APIs",
+      "AWS Textract",
+      "Lambda",
+      "S3",
+      "EventBridge",
+      "Git/GitHub"
     ]
   ]
 ];
@@ -87,23 +57,22 @@ export const experience = [
     "AI Specialist",
     "Mar 2025 – May 2026",
     [
-      "Partnered with executive leadership, product, operations, engineering and business users to clarify healthcare revenue cycle management (RCM) needs; presented reporting prototypes to the CEO, documented requirements and iterated on stakeholder feedback.",
-      "Developed a C#/.NET WinUI natural-language reporting application using OpenAI APIs and T-SQL. Mapped requirements across 11 business domains and 300+ fields; helped evaluate an existing SSAS cube and the potential need for a separate data lake.",
-      "Validated 79 RCM business questions across four formal testing rounds against stored procedures and reference reports; investigated discrepancies in joins, filters, dates, aggregations and unsupported relationships.",
-      "Developed multimodal medical document extraction for variable-layout charge and demographic forms, handwriting and checkboxes, supporting a radiology initiative associated with a $60K upfront enterprise sale and recurring processing revenue.",
-      "Built a scheduled AWS knowledge-ingestion pipeline using Lambda, S3 and EventBridge to synchronize enterprise documentation with an OpenAI vector store; implemented structured JSON workflows via API Gateway and coordinated IAM access with cloud administrators.",
-      "Helped define a patient billing-estimation workflow using insurance eligibility, payer fee schedules, procedure codes and business rules; documented technical improvements and pushed code changes through Azure DevOps."
+      "Worked with leadership, product, operations, engineering and business users to understand healthcare revenue cycle management (RCM) needs; presented reporting prototypes to the CEO and refined them based on feedback.",
+      "Mapped reporting requirements across 11 business domains and 300+ fields; helped evaluate an SSAS cube and a potential data lake. Developed and maintained a C#/.NET WinUI natural-language reporting MVP using OpenAI APIs and T-SQL.",
+      "Tested 79 RCM business questions across four formal rounds against stored procedures and reference reports; investigated joins, filters, dates, aggregations and unsupported relationships. Documented limitations and handoff details.",
+      "Helped define patient billing-estimation workflows using insurance eligibility, payer fee schedules, procedure codes and business rules; documented improvements and pushed changes through Azure DevOps.",
+      "Developed OCR workflows using AWS Textract and OpenAI to extract data from variable-layout medical charge and demographic forms, including handwriting and checkboxes, supporting a radiology initiative associated with a $60K upfront sale and recurring processing revenue.",
+      "Built a scheduled AWS Lambda, S3 and EventBridge pipeline to synchronize documentation with an OpenAI vector store; implemented JSON workflows through API Gateway and coordinated IAM access with cloud administrators."
     ]
   ],
   [
-    "Brooksource at Ally Financial",
+    "Brooksource (Ally Financial)",
     "Technical Release Coordinator (Contract)",
     "Feb 2024 – Sep 2024",
     [
-      "Coordinated weekly Digital Sprint Releases across 15+ engineering teams, aligning scope, milestones, dependencies, approvals and production readiness; supported 98% on-time delivery.",
-      "Led release planning and deployment calls, communicated risks, clarified ownership, followed up on action items and escalated blockers across technical and business stakeholders.",
-      "Created, tracked and closed 300+ change requests using ServiceNow and Jira; built dashboards for approvals, owners and blockers, and maintained Confluence release procedures.",
-      "Supported release process improvements that reduced preparation time by 15% and deployment issues by 5% in an enterprise CI/CD environment."
+      "Reviewed weekly Digital Sprint Release tickets and their linked change requests across three dashboards, supporting a release process involving 15+ engineering teams.",
+      "Facilitated release calls, followed up on action items and communicated issues to relevant stakeholders.",
+      "Tracked change request records in ServiceNow and Jira and maintained release procedures in Confluence."
     ]
   ],
   [
@@ -111,52 +80,7 @@ export const experience = [
     "Test Automation Engineer (Internship)",
     "May 2023 – Aug 2023",
     [
-      "Reviewed SAP ERP workflows and requirements; developed and executed automated tests using C#, Tricentis Tosca and OpenText ALM, reducing testing cycle time by 30% and supporting 99% defect-free releases.",
-      "Investigated failed tests, documented defects and collaborated with technical teams to validate fixes and application functionality."
-    ]
-  ],
-  [
-    "Transportation Advisors LLC",
-    "Accounting Analyst",
-    "Nov 2022 – May 2023",
-    [
-      "Analyzed client financial data, supported federal compliance reviews and prepared audit documentation for equipment purchase evaluations."
-    ]
-  ]
-];
-
-export const operations = [
-  [
-    "Magri Exterior Services",
-    "Owner (Part-Time)",
-    "Jul 2026 – Present",
-    [
-      "Manage customer acquisition, pricing, scheduling, resource allocation and service delivery for an exterior services business.",
-      "Developed OutreachFlow to streamline prospect research, lead management and reviewed outreach workflows, applying technology to a real business process."
-    ]
-  ],
-  [
-    "Sherwin-Williams",
-    "Sales Associate",
-    "Sep 2023 – Nov 2023",
-    [
-      "Assessed customer needs, recommended suitable products, explained product information and supported daily store operations."
-    ]
-  ],
-  [
-    "Skechers",
-    "Assistant Store Manager",
-    "Jul 2022 – Nov 2022",
-    [
-      "Supervised and coached 5–7 associates, coordinated staffing and daily priorities, used POS and CRM tools to monitor performance, and helped the team exceed quarterly sales targets."
-    ]
-  ],
-  [
-    "Industrial Pressure Works LLC",
-    "Industrial Pressure Washer Crew Lead",
-    "Mar 2020 – Dec 2020",
-    [
-      "Led a 2–4 person field crew, coordinating assignments, truck and equipment readiness, safety, service quality and customer communication."
+      "Supported automated SAP ERP testing using Tricentis Tosca; reviewed test results, investigated failures and documented defects."
     ]
   ]
 ];
@@ -164,20 +88,20 @@ export const operations = [
 export const projects = [
   [
     "outreachflow",
-    "OutreachFlow | Business process automation",
-    "Built a local-first .NET 10 / Blazor application with EF Core, SQLite and authenticated workspaces; integrated Tavily Search and Gmail APIs for prospect research and reviewed outreach, with Playwright tests and GitHub Actions CI."
+    "OutreachFlow — Business process automation",
+    "Independent .NET/Blazor application for prospect research, lead management and reviewed outreach."
   ],
   [
     "insurance-company-database",
-    "Insurance company database | Business systems design",
-    "Led a five-person academic team; designed a Microsoft Access relational database covering 15 entities and developed five SQL queries, five reports and five forms."
+    "Insurance company database — Academic project",
+    "Relational database design using Microsoft Access, queries, reports and forms."
   ]
 ];
 
 export const credentials = [
   [
     "University of North Carolina at Charlotte",
-    "BSBA, Management Information Systems, Dec 2023 | GPA: 3.92"
+    "BSBA, Management Information Systems, Dec 2023; GPA: 3.92"
   ],
   [
     "University of North Carolina at Charlotte",
