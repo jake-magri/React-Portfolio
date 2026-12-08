@@ -5,12 +5,15 @@ export const projects = [
     "title": "Natural-Language Reporting",
     "category": "Professional work · ImagineSoftware",
     "summary": "Mapped healthcare reporting requirements across 11 business domains and 300+ fields and developed a natural-language reporting MVP.",
-    "stack": "C# / .NET, SQL Server, T-SQL, SSAS, WinUI, OpenAI APIs",
+    "stack": "C# / .NET, SQL Server, T-SQL, SSAS, WinUI, OpenAI APIs, RDP, Azure DevOps Wiki, Confluence",
     "problem": "Business questions need to map to the right metrics, filters, and reporting context before a result can be useful.",
     "contribution": [
-      "Worked with leadership, product, operations, engineering and business users to understand healthcare revenue cycle management (RCM) needs; presented reporting prototypes to the CEO and refined them based on feedback.",
-      "Mapped reporting requirements across 11 business domains and 300+ fields; helped evaluate an SSAS cube and a potential data lake. Developed and maintained a C#/.NET WinUI natural-language reporting MVP using OpenAI APIs and T-SQL.",
-      "Tested 79 RCM business questions across four formal rounds against stored procedures and reference reports; investigated joins, filters, dates, aggregations and unsupported relationships. Documented limitations and handoff details."
+      "Conducted stakeholder discovery meetings, established functional reporting requirements and presented prototypes to the CEO.",
+      "Translated business requirements into technical requirements, implementation plans and milestones; maintained dashboards and Gantt charts for leadership.",
+      "Mapped reporting requirements across 11 business domains and 300+ fields and developed a C#/.NET WinUI reporting MVP with OpenAI APIs and T-SQL.",
+      "Worked with DBAs to evaluate SSAS production feasibility using RDP and server environments; identified architectural limitations requiring redesign.",
+      "Tested 79 RCM business questions across four formal rounds against stored procedures and reference reports; investigated joins, filters, dates, aggregations and unsupported relationships.",
+      "Discussed technical options with overseas data engineering and data science contractors and documented the proposed data lake approach and handoff in Azure DevOps Wiki and Confluence."
     ],
     "validation": "The important checks are whether the interpreted question, selected data, and returned result agree. Ambiguous requests need clarification and test cases.",
     "boundary": "Reporting MVP pending further QA and stakeholder testing. Internal code and client data are not published; no production rollout or universal query accuracy is claimed."
@@ -34,10 +37,11 @@ export const projects = [
     "title": "Healthcare Document Processing",
     "category": "Professional work · ImagineSoftware",
     "summary": "Developed OCR workflows using AWS Textract and OpenAI for medical charge and demographic forms.",
-    "stack": "AWS Textract, OpenAI APIs, OCR, structured data extraction",
+    "stack": "Python, AWS Lambda, AWS Textract, OpenAI APIs, OCR, structured data extraction",
     "problem": "Billing documents vary in structure and quality, making reliable extraction and review difficult.",
     "contribution": [
-      "Developed OCR workflows using AWS Textract and OpenAI to extract data from variable-layout medical charge and demographic forms, including handwriting and checkboxes, supporting a radiology initiative associated with a $60K upfront sale and recurring processing revenue."
+      "Developed Python OCR workflows deployed through AWS Lambda using Textract and OpenAI APIs to extract data from variable-layout medical charge and demographic forms, including handwriting and checkboxes.",
+      "Supported a human-in-the-loop SaaS data intake workflow associated with a $60K upfront sale and recurring processing revenue."
     ],
     "validation": "Extracted values need comparison with source documents and review of missing or uncertain fields before downstream use.",
     "boundary": "A public summary of my contribution. No patient data, proprietary implementation, compliance certification or unattended production reliability is claimed."
@@ -50,7 +54,7 @@ export const projects = [
     "stack": "AWS Lambda, S3, EventBridge, API Gateway, IAM coordination, OpenAI APIs",
     "problem": "Useful organizational knowledge is difficult to access when it is distributed across documentation and systems.",
     "contribution": [
-      "Built a scheduled AWS Lambda, S3 and EventBridge pipeline to synchronize documentation with an OpenAI vector store; implemented JSON workflows through API Gateway and coordinated IAM access with cloud administrators."
+      "Built a scheduled AWS Lambda, S3 and EventBridge pipeline to synchronize documentation with an OpenAI vector store; implemented JSON workflows through API Gateway and coordinated IAM access with cloud administrators. Supported source-grounded chatbot responses and hyperlinked references."
     ],
     "validation": "Answers should be checked against their source material. Retrieval quality, missing context, and uncertain answers remain important test cases.",
     "boundary": "Public summary of a technical contribution. Internal sources, code, and architecture are private."
@@ -59,26 +63,29 @@ export const projects = [
     "slug": "release-coordination",
     "title": "Enterprise Release Coordination",
     "category": "Professional work · Brooksource at Ally Financial",
-    "summary": "Reviewed weekly release tickets and linked change requests across three dashboards for a process involving 15+ engineering teams.",
-    "stack": "ServiceNow, Jira, Confluence, release coordination",
+    "summary": "Supported Digital and Storefront release cycles, change management and Mobile release process onboarding across an enterprise engineering organization.",
+    "stack": "ServiceNow, Jira, JQL, Confluence, GitLab CI/CD, AWS, LaunchDarkly",
     "problem": "Enterprise release processes need clear visibility into release tickets and linked change requests.",
     "contribution": [
-      "Reviewed weekly Digital Sprint Release tickets and their linked change requests across three dashboards, supporting a release process involving 15+ engineering teams.",
-      "Facilitated release calls, followed up on action items and communicated issues to relevant stakeholders.",
-      "Tracked change request records in ServiceNow and Jira and maintained release procedures in Confluence."
+      "Reviewed weekly Digital Sprint Release tickets and linked changes across three Jira dashboards for a process involving 15+ engineering teams.",
+      "Prepared alternating biweekly Digital and Storefront release documentation, facilitated scope reviews and release calls, and coordinated change management approvals.",
+      "Created and tracked ServiceNow change requests and maintained release procedures in Confluence.",
+      "Configured application secrets and supported controlled production deployments using GitLab CI/CD, AWS and LaunchDarkly feature flags.",
+      "Prepared weekly and biweekly executive release activity summaries and used JQL to investigate historical tickets and verify closure with owners.",
+      "Mapped legacy workflows and team structures, created Jira dashboards and facilitated Mobile engineering team onboarding into release management."
     ],
     "validation": "Reviewed release records and linked changes, followed up on action items, and communicated issues to relevant stakeholders.",
-    "boundary": "Supported an established release process; did not own engineering teams, project scope, milestones, or overall delivery outcomes."
+    "boundary": "Supported release coordination and process improvements; did not own engineering teams or overall delivery outcomes."
   },
   {
     "slug": "sap-erp-test-automation",
     "title": "SAP ERP Test Automation",
     "category": "Professional work · Domtar",
-    "summary": "Supported automated SAP ERP testing using Tricentis Tosca.",
+    "summary": "Facilitated automated SAP ERP testing using Tricentis Tosca.",
     "stack": "SAP ERP, Tricentis Tosca",
     "problem": "Enterprise changes require repeatable validation of workflows and communication of defects before release.",
     "contribution": [
-      "Supported automated SAP ERP testing using Tricentis Tosca; reviewed test results, investigated failures and documented defects."
+      "Facilitated automated SAP ERP testing using Tricentis Tosca; reviewed test results, investigated failures and documented defects."
     ],
     "validation": "Reviewed test results, investigated failures and documented defects.",
     "boundary": "Internship contribution to enterprise testing, not ownership of release quality or team performance metrics."
