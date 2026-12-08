@@ -7,11 +7,11 @@ function ExperienceGroup({ title, entries, id }) {
 }
 export default function Resume() {
   return <main className={styles.pageShell}>
-    <section className={styles.heroBlock}><p className={styles.eyebrow}>Business systems analysis · Requirements · Technology delivery</p><h1 className={styles.resumeHeader}>Experience &amp; credentials.</h1><p className={styles.resumeHeaderText}>{summary}</p><div className={styles.ctaRow}><a className={styles.primaryCta} href={resumePath} download="Jake-Magri-Business-Analyst-Resume.pdf">Download résumé</a><a className={styles.secondaryCta} href="#experience">Read experience</a></div></section>
+    <section className={styles.heroBlock}><p className={styles.eyebrow}>Business systems analysis · Requirements · Technology delivery</p><h1 className={styles.resumeHeader}>Experience &amp; credentials.</h1><p className={styles.resumeHeaderText}>{summary}</p><div className={styles.ctaRow}><a className={styles.primaryCta} href={resumePath} download="Jake-Magri-Business-Systems-Analyst-Resume.pdf">Download résumé</a><a className={styles.secondaryCta} href="#experience">Read experience</a></div></section>
     <section className={styles.skillGrid} aria-label="Core competencies">{skills.map(([title,items]) => <article key={title} className={styles.stackCategory}><h2>{title}</h2><div className={styles.skillPillContainer}>{items.map(skill => <span key={skill} className={styles.skillPill}>{skill}</span>)}</div></article>)}</section>
     <ExperienceGroup title="Professional experience" entries={experience} id="experience" />
     <section className={styles.experience}><h2>Selected projects</h2>{projects.map(([slug,title,description]) => <article key={slug}><h3><Link href={'/projects/' + slug}>{title}</Link></h3><p>{description}</p></article>)}</section>
     <section className={styles.experience}><h2>Education &amp; certifications</h2>{credentials.map(([institution,credential]) => <p key={credential}><strong>{institution}</strong><br />{credential}</p>)}</section>
-    <details className={styles.experience}><summary>Preview résumé PDF</summary><iframe src={resumePath} title="Jake Magri business analyst résumé" width="100%" height="850" loading="lazy" /><p><a href={resumePath}>Open the résumé directly</a> if your browser cannot display the preview.</p></details>
+    <details className={styles.experience}><summary>Preview résumé PDF</summary><iframe src={resumePath} title="Jake Magri business systems analyst résumé" width="100%" height="850" loading="lazy" /><p><a href={resumePath}>Open the résumé directly</a> if your browser cannot display the preview.</p></details>
   </main>;
 }
