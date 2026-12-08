@@ -6,9 +6,9 @@ const load = async source => import('data:text/javascript;base64,' + Buffer.from
 const { experience, skills, projects: selected, credentials } = await load(read('src/data/experience.js'));
 const all = experience;
 assert.deepEqual(all.map(entry => entry[0]), ['ImagineSoftware','Brooksource (Ally Financial)','Domtar']);
-assert.equal(all.reduce((count, entry) => count + entry[3].length, 0), 10);
+assert.equal(all.reduce((count, entry) => count + entry[3].length, 0), 19);
 const content = JSON.stringify(all);
-for (const term of ['CEO','11 business domains','300+ fields','SSAS','data lake','79 RCM','four formal','MVP','recurring processing revenue','$60K','AWS Textract','EventBridge','API Gateway','IAM','insurance eligibility','payer fee schedules','Azure DevOps','15+ engineering teams','three dashboards','Tricentis Tosca']) assert.ok(content.includes(term), 'Missing experience detail: ' + term);
+for (const term of ['CEO','11 business domains','300+ fields','SSAS','data lake','79 RCM','four formal','MVP','recurring processing revenue','$60K','AWS Textract','EventBridge','API Gateway','IAM','insurance eligibility','payer fee schedules','Azure DevOps','15+ engineering teams','three Jira dashboards','Python','JQL','GitLab CI/CD','LaunchDarkly','Gantt charts','RDP','Storefront','Mobile','continuous improvement','overseas','Azure DevOps Wiki','Tricentis Tosca']) assert.ok(content.includes(term), 'Missing experience detail: ' + term);
 assert.ok(!/300\+ change requests|98%|30%|99%|OpenText ALM|Transportation Advisors|Magri Exterior Services|Skechers/.test(content));
 assert.equal(selected.length, 2);
 assert.equal(credentials.length, 5);
@@ -33,6 +33,6 @@ for (const slug of ['document-intelligence-workflows','building-trustworthy-retr
 for (const post of blogData) assert.ok(post.content && post.category && post.excerpt);
 const pdf = readFileSync(new URL('../public/documents/jake-magri-resume.pdf', import.meta.url));
 const hash = createHash('sha1').update('blob ' + pdf.length + '\0').update(pdf).digest('hex');
-assert.equal(hash, 'ee822502ddcab77ceced2e66ce1a15a96ea65d1b', 'Approved résumé PDF changed; review and update the audit intentionally');
+assert.equal(hash, 'ade6cd876c2ec54b9b351db40b9392ef9c706400', 'Approved résumé PDF changed; review and update the audit intentionally');
 for (const path of ['src/components/AboutMe.js','src/components/Resume.js','src/components/header/nav/NavTabs.js','src/components/footer/Footer.js','src/components/SiteHead.js','src/pages/_app.js','src/pages/index.js','src/pages/contact.js','src/pages/consulting.js','src/pages/resume.js','src/pages/blogs.js','src/pages/portfolio.js','src/pages/resources.js','src/pages/case-studies.js']) assert.ok(!/Software Developer|Jake-Magri-Software-Resume|Army National Guard/.test(read(path)), 'Outdated branding or omitted service in ' + path);
-console.log('Content audit passed: 3 employers, 10 experience bullets, ' + projects.length + ' project routes, ' + blogData.length + ' insight routes, approved Business Analyst PDF.');
+console.log('Content audit passed: 3 employers, 19 experience bullets, ' + projects.length + ' project routes, ' + blogData.length + ' insight routes, approved master Business Systems Analyst PDF.');
